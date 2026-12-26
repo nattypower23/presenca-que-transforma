@@ -88,3 +88,18 @@ $("#shareBtn").onclick=async()=>{
 };
 $("#copyBtn").onclick=async()=>{if(!currentText)make();try{await navigator.clipboard.writeText(currentText);toast("Mensagem copiada.")}catch{toast("Não foi possível copiar.")}};
 $("#downloadBtn").onclick=async()=>{if(!currentText)make();try{let blob=await createArtBlob(),url=URL.createObjectURL(blob),a=document.createElement("a");a.href=url;a.download="presenca-que-transforma.png";a.click();setTimeout(()=>URL.revokeObjectURL(url),3000);toast("Arte PNG salva.")}catch{toast("Não foi possível gerar a arte neste navegador.")}};
+
+// Navegação, identidade da marca, backup e instalação PWA
+function activateTab(name){document.querySelectorAll('.tab').forEach(b=>b.classList.toggle('active',b.dataset.tab===name));document.querySelectorAll('.tabpage').forEach(p=>p.classList.toggle('hidden',p.id!==`tab-${name}`));window.scrollTo({top:0,behavior:'smooth'});}
+document.querySelectorAll('.tab[data-tab]').forEach(button=>button.addEventListener('click',()=>activateTab(button.dataset.tab)));
+renderOccasions();renderContacts();renderHistory();
+if(brand.signature)$('#signature').value=brand.signature;
+if(brand.slogan)$('#slogan').value=brand.slogan;
+if(brand.owner)$('#owner').value=brand.owner;
+$('#saveBrand').addEventListener('click',()=>{brand={signature:$('#signature').value.trim()||'Presença que Transforma',slogan:$('#slogan').value.trim(),owner:$('#owner').value.trim()};save('pqt_brand',brand);toast('Identidade da marca salva neste aparelho.')});
+$('#exportData').addEventListener('click',()=>{const data={contacts,history,brand,exportedAt:new Date().toISOString()};const blob=new Blob([JSON.stringify(data,null,2)],{type:'application/json'});const url=URL.createObjectURL(blob);const a=document.createElement('a');a.href=url;a.download='backup-presenca-que-transforma.json';a.click();setTimeout(()=>URL.revokeObjectURL(url),1500);toast('Backup preparado para salvar.')});
+$('#importFile').addEventListener('change',async event=>{const file=event.target.files?.[0];if(!file)return;try{const data=JSON.parse(await file.text());if(!Array.isArray(data.contacts)||!Array.isArray(data.history))throw new Error('Arquivo inválido');contacts=data.contacts;history=data.history;brand=data.brand||{};save('pqt_contacts',contacts);save('pqt_history',history);save('pqt_brand',brand);$('#signature').value=brand.signature||'Presença que Transforma';$('#slogan').value=brand.slogan||'';$('#owner').value=brand.owner||'';renderContacts();renderHistory();toast('Backup restaurado com sucesso.')}catch{toast('Não foi possível restaurar este arquivo de backup.')}event.target.value=''});
+let deferredInstallPrompt=null;
+window.addEventListener('beforeinstallprompt',event=>{event.preventDefault();deferredInstallPrompt=event;$('#installBtn').hidden=false});
+$('#installBtn').addEventListener('click',async()=>{if(!deferredInstallPrompt){toast('Use o menu do navegador para adicionar à tela inicial.');return}deferredInstallPrompt.prompt();await deferredInstallPrompt.userChoice;deferredInstallPrompt=null;$('#installBtn').hidden=true});
+if('serviceWorker' in navigator && location.protocol.startsWith('http'))window.addEventListener('load',()=>navigator.serviceWorker.register('./sw.js').catch(()=>{}));
