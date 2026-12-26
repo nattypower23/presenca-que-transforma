@@ -1,0 +1,18 @@
+{
+  "name": "Presença que Transforma",
+  "short_name": "Presença",
+  "description": "Assistente cristão de mensagens personalizadas",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#fbf6ef",
+  "theme_color": "#5a3d4c",
+  "lang": "pt-BR",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

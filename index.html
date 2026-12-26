@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#5a3d4c"><meta name="description" content="Assistente cristão de mensagens personalizadas.">
+<title>Presença que Transforma</title><link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="icon.svg"><link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="topbar"><div class="brand-mark">✦</div><div class="brand"><p class="eyebrow">ASSISTENTE CRISTÃO</p><h1>Presença que <span>Transforma</span></h1><p class="tagline">A Palavra que alcança. A presença que transforma.</p></div><button id="installBtn" class="install-btn" hidden>Instalar</button></header>
+<main>
+<section class="welcome"><p class="eyebrow">FÉ, CUIDADO E PALAVRAS COM PROPÓSITO</p><h2>Uma mensagem especial, <em>sem começar do zero.</em></h2><p>Crie mensagens cristãs para pessoas queridas, igreja, grupos e datas especiais. O aplicativo registra o que você já usou para evitar repetições.</p></section>
+<nav class="tabs"><button class="tab active" data-tab="criar">Criar mensagem</button><button class="tab" data-tab="historico">Histórico</button><button class="tab" data-tab="contatos">Contatos</button><button class="tab" data-tab="marca">Minha marca</button></nav>
+<section id="tab-criar" class="tabpage">
+<div class="panel"><div class="heading"><div><p class="eyebrow">01 · DESTINATÁRIO</p><h2>Para quem vamos escrever?</h2></div><span class="orn">✧</span></div>
+<label for="contactSelect">Escolha um contato</label><select id="contactSelect"><option value="">Mensagem geral (sem nome)</option></select>
+<div class="row"><input id="newContact" maxlength="45" placeholder="Adicionar nome ou apelido"><button id="addContact" class="secondary">Salvar contato</button></div>
+<label for="relationship">Forma de tratamento (opcional)</label><select id="relationship"><option value="">Usar somente o nome</option><option>Querida</option><option>Querido</option><option>Irmã</option><option>Irmão</option><option>Mãe</option><option>Pastora</option><option>Pastor</option><option>Amiga</option><option>Amigo</option></select>
+</div>
+<div class="panel"><div class="heading"><div><p class="eyebrow">02 · OCASIÃO</p><h2>Que tipo de mensagem?</h2></div><span class="orn">✧</span></div>
+<div class="occasion-grid" id="occasionGrid"></div>
+<label for="tone">Estilo da mensagem</label><select id="tone"><option value="acolhedora">Acolhedora e carinhosa</option><option value="forte">Forte e edificante</option><option value="curta">Curta e direta</option><option value="reflexiva">Reflexiva</option></select>
+<label for="customNote">Inclua um detalhe pessoal (opcional)</label><textarea id="customNote" rows="2" placeholder="Ex.: Estou com saudades e orando por você."></textarea>
+<label class="checkline"><input type="checkbox" id="includeVerse" checked> Incluir referência bíblica</label>
+<button id="generateBtn" class="primary full">Criar uma mensagem inédita <span>✦</span></button>
+<p class="hint" id="repeatHint">O aplicativo evita repetir mensagens já usadas neste aparelho, até esgotar as opções disponíveis.</p>
+</div>
+<div class="panel result" id="resultPanel"><div class="heading"><div><p class="eyebrow">03 · REVISE E COMPARTILHE</p><h2>Sua mensagem</h2></div><span class="orn">✧</span></div>
+<div class="art-card" id="artCard"><div class="art-star">✦</div><p class="art-brand" id="artBrand">PRESENÇA QUE TRANSFORMA</p><div class="goldline"></div><h3 id="artGreeting">Que Deus abençoe seu dia!</h3><p id="artText">Sua mensagem aparecerá aqui.</p><p id="artVerse" class="verse"></p><div class="goldline"></div><p id="artSignature" class="signature">Com carinho, Presença que Transforma</p><p class="art-star">✦</p></div>
+<div class="actions"><button id="shareBtn" class="primary">Compartilhar</button><button id="copyBtn" class="secondary">Copiar texto</button><button id="downloadBtn" class="secondary">Salvar arte</button><button id="anotherBtn" class="secondary">Outra mensagem</button></div>
+<p class="hint">O WhatsApp abre para você escolher a conversa ou o grupo. Você sempre confirma o envio.</p></div>
+</section>
+<section id="tab-historico" class="tabpage hidden"><div class="panel"><div class="heading"><div><p class="eyebrow">SUAS CRIAÇÕES</p><h2>Histórico de mensagens</h2></div><span class="orn">✧</span></div><p class="hint">Veja o que já foi criado. O histórico ajuda a evitar mensagens repetidas neste aparelho.</p><div id="historyList"></div><button id="clearHistory" class="secondary full">Limpar histórico de mensagens</button></div></section>
+<section id="tab-contatos" class="tabpage hidden"><div class="panel"><div class="heading"><div><p class="eyebrow">PESSOAS QUERIDAS</p><h2>Meus contatos</h2></div><span class="orn">✧</span></div><p class="hint">Cadastre nomes e apelidos para personalizar mensagens rapidamente.</p><div id="contactsList"></div></div></section>
+<section id="tab-marca" class="tabpage hidden"><div class="panel"><div class="heading"><div><p class="eyebrow">IDENTIDADE VISUAL</p><h2>Sua assinatura</h2></div><span class="orn">✧</span></div><label for="signature">Nome da página</label><input id="signature" value="Presença que Transforma"><label for="slogan">Slogan</label><input id="slogan" value="A Palavra que alcança. A presença que transforma."><label for="owner">Assinatura pessoal opcional</label><input id="owner" placeholder="Ex.: Com carinho, Natty"><button id="saveBrand" class="primary full">Salvar minha identidade</button><button id="exportData" class="secondary full">Fazer backup dos meus dados</button><label for="importFile" class="filelabel">Restaurar backup</label><input id="importFile" type="file" accept="application/json"></div></section>
+</main>
+<footer>✦ Conteúdo cristão para compartilhar fé, esperança e amor. ✦</footer><div id="toast" role="status"></div><script src="app.js"></script>
+</body></html>
