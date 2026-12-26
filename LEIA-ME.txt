@@ -1,18 +1,25 @@
-PRESENÇA QUE TRANSFORMA — VERSÃO 5
+PRESENÇA QUE TRANSFORMA — VERSÃO 6
+Biblioteca ampliada de mensagens e ocasiões
 
-Atualização de conteúdo e identidade visual.
-
-NOVIDADES
-- Categorias agrupadas por finalidade para facilitar a escolha.
-- Saudações: Bom dia, Boa tarde e Boa noite.
-- Novas opções: Reflexão, Palavra de encorajamento, Confiança em Deus, Recomeço, Gratidão a Deus, Mensagem de carinho, Saudades e Pedido de oração.
-- Biblioteca ampliada com textos mais desenvolvidos e referências bíblicas.
-- Nova identidade visual editorial em ameixa, creme, rosé e champagne.
-- Artes compartilháveis redesenhadas em formato vertical, com fundo ameixa e detalhes champagne.
-- Mantidos contatos, histórico, backup, compartilhamento e instalação PWA.
+Esta atualização amplia a biblioteca para mais de 80 categorias, organizadas em grupos:
+- Saudações e rotina (bom dia, boa tarde, boa noite, madrugada, semana, domingo e início/fim do mês)
+- Reflexões, fé, encorajamento, ânimo, consolo, esperança, sabedoria e apoio
+- Carinho, saudade, família, amizade e relacionamentos
+- Igreja, culto, visitantes, Santa Ceia, congresso, pastor/pastora, conjuntos e novos convertidos
+- Datas comemorativas e calendário: Ano Novo, Réveillon, Natal, Páscoa, datas familiares, profissionais, sociais, religiosas e campanhas de conscientização.
 
 COMO ATUALIZAR
-Substitua os arquivos existentes no repositório GitHub pelos arquivos desta pasta, mantendo os mesmos nomes e enviando para a branch main. Aguarde o Pages publicar. Feche e reabra o app; se necessário, atualize a página para renovar o cache.
+1. Faça backup dos contatos e do histórico em Minha marca > Fazer backup dos meus dados.
+2. Extraia o ZIP.
+3. No GitHub, abra Add file > Upload files.
+4. Envie os sete arquivos com os mesmos nomes para a branch main e confirme Commit changes.
+5. Aguarde a publicação. Feche e reabra o PWA; se necessário, atualize a página do Chrome.
 
-OBSERVAÇÕES
-As mensagens são uma biblioteca local finita, não geração ilimitada por IA. As referências são referências sugeridas e devem ser conferidas na tradução bíblica escolhida antes de uso público. Os dados pessoais ficam no armazenamento local do navegador; faça backup para não perdê-los.
+DADOS E LIMITAÇÕES
+- Contatos e histórico ficam no armazenamento local do navegador/aparelho.
+- Faça backup antes de atualizar ou trocar de aparelho.
+- A biblioteca é ampla, mas finita e poderá ser ampliada em novas versões.
+- O calendário contempla datas amplamente observadas no Brasil e datas cristãs/culturais; datas locais ou novas comemorações podem ser adicionadas futuramente.
+- Datas móveis dependem do ano; esta versão oferece categorias de mensagens, não uma agenda automática de notificações.
+- Referências bíblicas são sugestões. Confira o texto e o contexto na tradução ARC antes de compartilhar como citação literal.
+- O aplicativo não envia mensagens sem confirmação do usuário.
