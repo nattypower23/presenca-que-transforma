@@ -8,7 +8,7 @@
 <body>
 <header class="topbar"><div class="brand-mark">✦</div><div class="brand"><p class="eyebrow">ASSISTENTE CRISTÃO</p><h1>Presença que <span>Transforma</span></h1><p class="tagline">A Palavra que alcança. A presença que transforma.</p></div><button id="installBtn" class="install-btn" hidden>Instalar</button></header>
 <main>
-<section class="welcome"><p class="eyebrow">FÉ, CUIDADO E PALAVRAS COM PROPÓSITO</p><h2>Uma mensagem especial, <em>sem começar do zero.</em></h2><p>Crie mensagens cristãs personalizadas para família, amigos e igreja. Escolha a saudação, a forma de tratamento e receba uma arte pronta para compartilhar.</p></section>
+<section class="welcome"><div class="welcome-kicker"><span class="pulse-dot"></span> PALAVRAS COM PROPÓSITO</div><h2>Palavras que acolhem.<br><em>Mensagens que permanecem.</em></h2><p>Escolha o que deseja transmitir: uma reflexão, um carinho, uma palavra de fé ou uma saudação para cada momento do dia.</p><div class="welcome-tags"><span>✦ Fé</span><span>♡ Afeto</span><span>☼ Esperança</span></div></section>
 <nav class="tabs"><button class="tab active" data-tab="criar">Criar</button><button class="tab" data-tab="historico">Histórico</button><button class="tab" data-tab="contatos">Contatos</button><button class="tab" data-tab="marca">Minha marca</button></nav>
 <section id="tab-criar" class="tabpage">
 <div class="panel"><div class="heading"><div><p class="eyebrow">01 · DESTINATÁRIO</p><h2>Para quem vamos escrever?</h2></div><span class="orn">✧</span></div>
@@ -21,15 +21,15 @@
 <option value="">Saudação automática pela ocasião</option><option>A Paz do Senhor!</option><option>Graça e Paz!</option><option>Shalom!</option><option>Que a paz do Senhor esteja contigo!</option><option>Olá!</option><option>Com carinho,</option>
 </select>
 </div>
-<div class="panel"><div class="heading"><div><p class="eyebrow">02 · OCASIÃO</p><h2>Que tipo de mensagem?</h2></div><span class="orn">✧</span></div>
-<div class="occasion-grid" id="occasionGrid"></div>
+<div class="panel"><div class="heading"><div><p class="eyebrow">02 · OCASIÃO</p><h2>O que você deseja transmitir?</h2></div><span class="orn">✧</span></div>
+<p class="section-intro">Encontre a mensagem pelo sentimento ou pela ocasião. Há opções para manhã, tarde e noite, além de reflexões e palavras de fortalecimento.</p><div id="occasionGrid"></div>
 <label for="tone">Estilo da mensagem</label><select id="tone"><option value="acolhedora">Acolhedora e carinhosa</option><option value="forte">Forte e edificante</option><option value="curta">Curta e direta</option><option value="reflexiva">Reflexiva</option></select>
 <label for="customNote">Inclua um detalhe pessoal (opcional)</label><textarea id="customNote" rows="2" placeholder="Ex.: Estou com saudades e orando por você."></textarea>
 <label class="checkline"><input type="checkbox" id="includeVerse" checked> Incluir referência bíblica</label>
 <button id="generateBtn" class="primary full">Criar uma mensagem inédita <span>✦</span></button>
 <p class="hint" id="repeatHint">O aplicativo evita repetir mensagens já usadas neste aparelho, até esgotar as opções disponíveis.</p>
 </div>
-<div class="panel result" id="resultPanel"><div class="heading"><div><p class="eyebrow">03 · REVISE E COMPARTILHE</p><h2>Sua mensagem</h2></div><span class="orn">✧</span></div>
+<div class="panel result" id="resultPanel"><div class="heading"><div><p class="eyebrow">03 · REVISE E COMPARTILHE</p><h2>Uma mensagem para guardar</h2></div><span class="orn">✧</span></div>
 <div class="art-card" id="artCard"><div class="art-star">✦</div><p class="art-brand" id="artBrand">PRESENÇA QUE TRANSFORMA</p><div class="goldline"></div><h3 id="artGreeting">Que Deus abençoe seu dia!</h3><p id="artText">Sua mensagem aparecerá aqui.</p><p id="artVerse" class="verse"></p><div class="goldline"></div><p id="artSignature" class="signature">Com carinho, Presença que Transforma</p><p class="art-star">✦</p></div>
 <div class="actions"><button id="shareBtn" class="primary">Compartilhar arte e mensagem</button><button id="copyBtn" class="secondary">Copiar texto</button><button id="downloadBtn" class="secondary">Baixar arte PNG</button><button id="anotherBtn" class="secondary">Outra mensagem</button></div>
 <p class="hint">O WhatsApp abre para você escolher a conversa ou o grupo. Você sempre confirma o envio.</p></div>

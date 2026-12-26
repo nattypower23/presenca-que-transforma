@@ -1,28 +1,18 @@
-PRESENÇA QUE TRANSFORMA — VERSÃO 2
+PRESENÇA QUE TRANSFORMA — VERSÃO 5
 
-Recursos:
-- Categorias exclusivamente cristãs e evangélicas.
-- Várias mensagens por ocasião.
-- Evita repetir a mesma base até esgotar as mensagens daquela categoria no aparelho.
-- Ao esgotar a categoria, avisa e reinicia o ciclo.
-- Contatos, apelidos e forma de tratamento.
-- Personalização da assinatura.
-- Histórico local das mensagens geradas.
-- Compartilhamento nativo do Android, copiar texto e salvar arte SVG.
-- Backup e restauração de contatos, histórico e identidade visual.
-- PWA com cache para uso offline após carregar online.
+Atualização de conteúdo e identidade visual.
 
-PUBLICAÇÃO GRATUITA:
-1. Criar uma conta no GitHub.
-2. Criar repositório público chamado presenca-que-transforma.
-3. Enviar todos os arquivos deste ZIP para a raiz.
-4. Em Settings > Pages, selecionar Deploy from a branch, branch main e pasta /(root).
-5. Abrir o endereço HTTPS fornecido no Chrome Android e escolher Instalar app / Adicionar à tela inicial.
+NOVIDADES
+- Categorias agrupadas por finalidade para facilitar a escolha.
+- Saudações: Bom dia, Boa tarde e Boa noite.
+- Novas opções: Reflexão, Palavra de encorajamento, Confiança em Deus, Recomeço, Gratidão a Deus, Mensagem de carinho, Saudades e Pedido de oração.
+- Biblioteca ampliada com textos mais desenvolvidos e referências bíblicas.
+- Nova identidade visual editorial em ameixa, creme, rosé e champagne.
+- Artes compartilháveis redesenhadas em formato vertical, com fundo ameixa e detalhes champagne.
+- Mantidos contatos, histórico, backup, compartilhamento e instalação PWA.
 
-LIMITAÇÕES HONESTAS:
-- A não repetição é controlada por categoria e pelo histórico salvo neste aparelho. Ao apagar dados ou restaurar um backup antigo, a memória de uso pode mudar.
-- Não existe promessa de mensagens infinitas e sempre inéditas: o aplicativo tem um acervo inicial e reinicia o ciclo quando as opções daquela categoria acabam.
-- Referências bíblicas são referências temáticas; confira o texto na tradução ARC antes de publicar, especialmente em mensagens comemorativas.
-- O arquivo de arte é SVG; alguns aparelhos abrem no navegador/arquivos, e nem toda galeria aceita SVG. Próxima melhoria recomendada: exportação PNG.
-- O compartilhamento não envia automaticamente: você escolhe o contato/grupo e confirma.
-- Contatos e dados ficam no armazenamento local do navegador; use o backup para preservar.
+COMO ATUALIZAR
+Substitua os arquivos existentes no repositório GitHub pelos arquivos desta pasta, mantendo os mesmos nomes e enviando para a branch main. Aguarde o Pages publicar. Feche e reabra o app; se necessário, atualize a página para renovar o cache.
+
+OBSERVAÇÕES
+As mensagens são uma biblioteca local finita, não geração ilimitada por IA. As referências são referências sugeridas e devem ser conferidas na tradução bíblica escolhida antes de uso público. Os dados pessoais ficam no armazenamento local do navegador; faça backup para não perdê-los.
